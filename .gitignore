@@ -1,0 +1,13 @@
+# 系统镜像与备份（体积大，且含厂商二进制，不入库）
+*.img
+*.img.zst
+*.img.zst.part*
+*.iso
+backup/
+gpt-backup.bin
+
+# 临时文件
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
